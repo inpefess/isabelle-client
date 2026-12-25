@@ -58,18 +58,6 @@ addopts = """--doctest-modules
     --junit-xml test-results/isabelle-client.xml"""
 testpaths = ["src"]
 
-[tool.tox]
-isolated_build_env = "true"
-env_list = ["py311", "py312", "py313", "py314", "py315"]
-
-[tool.tox.env_run_base]
-deps = ["pytest", "coverage", "ty", "toml", "pyroma", "ruff", "pydoclint"]
-commands =[
-    ["ruff", "format"], ["ruff", "check"], ["pydoclint", "src"],
-    ["ty", "check"], ["pyroma", "-n", "10", "."],
-    ["coverage", "run"], ["coverage", "xml"], ["coverage", "report"]
-]
-
 [tool.tbump]
 github_url = "https://github.com/inpfess/isabelle-client/"
 

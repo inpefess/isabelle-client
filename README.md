@@ -1,6 +1,6 @@
 [![PyPI
 version](https://badge.fury.io/py/isabelle-client.svg)](https://badge.fury.io/py/isabelle-client)[![Anaconda
-version](https://anaconda.org/conda-forge/isabelle-client/badges/version.svg)](https://anaconda.org/conda-forge/isabelle-client)[![CircleCI](https://circleci.com/gh/inpefess/isabelle-client.svg?style=svg)](https://circleci.com/gh/inpefess/isabelle-client)[![Documentation
+version](https://anaconda.org/conda-forge/isabelle-client/badges/version.svg)](https://anaconda.org/conda-forge/isabelle-client)[![Documentation
 Status](https://readthedocs.org/projects/isabelle-client/badge/?version=latest)](https://isabelle-client.readthedocs.io/en/latest/?badge=latest)[![codecov](https://codecov.io/gh/inpefess/isabelle-client/branch/master/graph/badge.svg)](https://codecov.io/gh/inpefess/isabelle-client)[![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--031--16681--5__24-blue)](https://doi.org/10.1007/978-3-031-16681-5_24)
 
 # Python client for Isabelle server
