@@ -57,7 +57,7 @@ isabelle.shutdown()
 ```
 
 For more details, follow the [usage
-example](https://isabelle-client.readthedocs.io/en/latest/example.html)
+example](https://isabelle-client.readthedocs.io/en/latest/example/)
 from documentation or a
 [notebook](https://github.com/inpefess/isabelle-client/blob/master/examples/example.ipynb).
 
@@ -149,6 +149,6 @@ also is a somewhat more complete (but unpublished)
 # How to Contribute
 
 Please follow [the contribution
-guide](https://isabelle-client.readthedocs.io/en/latest/contributing.html)
+guide](https://isabelle-client.readthedocs.io/en/latest/contributing/)
 while adhering to [the code of
-conduct](https://isabelle-client.readthedocs.io/en/latest/code-of-conduct.html).
+conduct](https://isabelle-client.readthedocs.io/en/latest/code-of-conduct/).
