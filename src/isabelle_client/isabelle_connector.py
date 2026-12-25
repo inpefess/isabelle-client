@@ -14,7 +14,7 @@
 """Isabelle Connector
 
 A connector to the Isabelle server, hiding server interactions.
-"""  # ruff: ignore[missing-trailing-period]
+"""  # ruff: ignore[docstring-summary-without-period]
 
 import logging
 from collections.abc import Sequence

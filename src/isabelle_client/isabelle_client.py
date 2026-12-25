@@ -15,7 +15,7 @@
 ================
 
 A Python client to `Isabelle <https://isabelle.in.tum.de>`__ server
-"""  # ruff: ignore[missing-blank-line-after-summary, missing-trailing-period]
+"""  # ruff: ignore[incorrect-blank-line-after-docstring-summary, docstring-summary-without-period]
 
 import asyncio
 import json
@@ -125,7 +125,7 @@ class IsabelleClient:
             )
         ]
 
-    def session_build(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def session_build(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         self,
         session: str,
         preferences: str | None = None,
@@ -204,7 +204,7 @@ class IsabelleClient:
             for raw_response in raw_responses
         ]
 
-    def session_start(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def session_start(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         self,
         session: str = "Main",
         preferences: str | None = None,
@@ -325,7 +325,7 @@ class IsabelleClient:
             for raw_response in raw_responses
         ]
 
-    def use_theories(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def use_theories(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         self,
         session_id: str,
         theories: list[str],

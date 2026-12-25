@@ -14,7 +14,7 @@
 """
 Data Models
 ===========
-"""  # ruff: ignore[missing-blank-line-after-summary, missing-trailing-period]
+"""  # ruff: ignore[incorrect-blank-line-after-docstring-summary, docstring-summary-without-period]
 
 import json
 from enum import Enum

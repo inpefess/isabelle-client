@@ -16,7 +16,7 @@ Utilities
 ==========
 
 A collection of different useful functions.
-"""  # ruff: ignore[missing-blank-line-after-summary, missing-trailing-period]
+"""  # ruff: ignore[incorrect-blank-line-after-docstring-summary, docstring-summary-without-period]
 
 import asyncio
 import json
